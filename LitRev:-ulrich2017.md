@@ -21,6 +21,10 @@ The method is **efficient** because it presents a minimal computational load.
 
 The **key capability** is the tracking of the desired relative motion (accurate and precise) despite perturbations and dynamic uncertainties, complicated by the short timescale and small separations at play.
 
+> [!TIP]
+> The second paragraph of Page 2 is a great reference for the inspection orbit problem.
+
+
 # Background
 
 - Reference missions
@@ -63,9 +67,6 @@ The **key capability** is the tracking of the desired relative motion (accurate 
     - indirect adaptive ILC
     - robust periodic learning control
     - disturbance reject / compensate
-
-> [!TIP]
-> The second paragraph of Page 2 is a great reference for the inspection orbit problem.
 
 ## Contributions 
 1. confidence level factor
