@@ -1,4 +1,4 @@
-# Key questions
+# Questions
 
 - [ ] Why is the non-causal term dropped from the algorithm completely?
 - [ ] Why does the paper claim that saturation is avoided when it is not?
