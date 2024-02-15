@@ -88,7 +88,7 @@ To understand why, note that we are starting at rest (i.e., $v = 0$) yet our des
 
 $$ v = \omega r = \frac{ 2 \pi r }{ T } = \frac{ 2 \pi \thinspace 50 \thinspace \mathrm{m} } { 300 \thinspace \mathrm{s} } = 1.04 \thinspace \mathrm{m \cdot s^{-1} } $$
 
-which combines with the corresponding derivative gain $k_{d,33} = 3$ to saturate our 2.5 N thruster, *regardless* of the learning approach.
+which combines with the corresponding derivative gain $[k_d]_{33} = 3$ to saturate our 2.5 N thruster, *regardless* of the learning approach.
 
 Note that the calculated $\Delta v$ corresponds to a thruster pulse of length
 
