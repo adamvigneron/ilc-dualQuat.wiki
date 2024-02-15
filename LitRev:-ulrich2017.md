@@ -106,7 +106,7 @@ Running 20 iterations conservative also doesn't seem improve that metric.
 
 Note that the desired inspection trajectory requires a centripetal force of
 
-$$ F_c = m a_c = m \omega^2 r = m \left( \frac{ 2 \pi }{ T } \right)^2 r = 20 \thinspace \mathrm{kg} \cdot \left( \frac{ 2 \pi }{ 300 \thinspace \mathrm{s} } )^2 \cdot 50 \thinspace \mathrm{m} = 0.44 \thinspace \mathrm{N}. $$
+$$ F_c = m a_c = m \omega^2 r = m \left( \frac{ 2 \pi }{ T } \right)^2 r = 20 \thinspace \mathrm{kg} \cdot \left( \frac{ 2 \pi }{ 300 \thinspace \mathrm{s} } \right)^2 \cdot 50 \thinspace \mathrm{m} = 0.44 \thinspace \mathrm{N}. $$
 
 We could, for example, design a reference trajectory which apportions
 - ~0.5 N to the centripetal acceleration, and
