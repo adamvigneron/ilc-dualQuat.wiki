@@ -110,6 +110,6 @@ $$ F_c = m a_c = m \omega^2 r = m \left( \frac{ 2 \pi }{ T } \right)^2 r = 20 \t
 
 We could, for example, design a reference trajectory which apportions
 - ~0.5 N to the centripetal acceleration, and
-- ~1.0 N to the thruster pulse
+- ~1.0 N to for the along-track thruster pulse
 
 Such an approach is also included in the [MATLAB script](../blob/main/literature/ulrich2017.mlx).
